@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; 导入后卸载插件注册项（仅删除注册信息，不删除 DLL 文件）
+; GstarCAD 2021（默认 R21 zh-CN）
+
+[-HKEY_CURRENT_USER\SOFTWARE\Gstarsoft\GstarCAD\R21\zh-CN\Applications\AttributeMapping]

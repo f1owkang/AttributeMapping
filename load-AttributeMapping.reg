@@ -1,0 +1,8 @@
+Windows Registry Editor Version 5.00
+
+; 导入后自动注册 .NET 插件（GstarCAD 2021，默认 R21 zh-CN）
+; 如需修改路径，请编辑 Loader 的值
+
+[HKEY_CURRENT_USER\SOFTWARE\Gstarsoft\GstarCAD\R21\zh-CN\Applications\AttributeMapping]
+"MANAGED"=dword:00000001
+"Loader"="C:\\Users\\leo\\source\\repos\\AttributeMapping\\bin\\x64\\Debug\\AttributeMapping.dll"
