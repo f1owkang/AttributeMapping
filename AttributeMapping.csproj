@@ -84,6 +84,7 @@
     <None Include="load-AttributeMapping.reg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Include="README.md" />
     <None Include="unload-AttributeMapping.reg">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
